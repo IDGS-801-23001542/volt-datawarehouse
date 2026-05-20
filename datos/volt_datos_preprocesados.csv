@@ -1,0 +1,11 @@
+fecha,hora,movimiento,direccion,sensor,distancia_cm,bateria_porcentaje,duracion_segundos,estado_robot,errores_detectados
+2026-05-20,10:00,avanzar,adelante,ultrasonico,35,90,5,activo,0
+2026-05-20,10:02,girar,izquierda,ultrasonico,28,88,3,activo,0
+2026-05-20,10:04,detenerse,ninguno,bateria,0,85,2,detenido,0
+2026-05-20,10:06,avanzar,adelante,ultrasonico,15,82,4,activo,1
+2026-05-20,10:08,girar,derecha,ultrasonico,22,80,3,activo,0
+2026-05-20,10:10,avanzar,adelante,ultrasonico,40,78,6,activo,0
+2026-05-20,10:12,detenerse,ninguno,bateria,0,76,2,detenido,0
+2026-05-20,10:14,girar,izquierda,ultrasonico,18,74,3,activo,1
+2026-05-20,10:16,avanzar,adelante,ultrasonico,30,72,5,activo,0
+2026-05-20,10:18,detenerse,ninguno,bateria,0,70,2,detenido,0
